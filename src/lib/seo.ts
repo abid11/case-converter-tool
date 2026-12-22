@@ -1,4 +1,4 @@
-export const SITE_BASE_URL = 'https://case-converter-tool.vercel.app';
+export const SITE_BASE_URL = 'https://case-converter-tool-sage.vercel.app';
 
 interface PageMeta {
   title: string;

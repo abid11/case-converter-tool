@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://case-converter-tool.vercel.app/sitemap.xml
+Sitemap: https://case-converter-tool-sage.vercel.app/sitemap.xml
